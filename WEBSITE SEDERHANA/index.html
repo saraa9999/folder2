@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrowEducation - Membangun Masa Depan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brown: {
+                            50: '#FFF8F0',
+                            100: '#EFEBE9',
+                            200: '#D7CCC8',
+                            300: '#BCAAA4',
+                            400: '#A1887F',
+                            500: '#8D6E63',
+                            600: '#795548',
+                            700: '#6D4C41',
+                            800: '#5D4037',
+                            900: '#4E342E',
+                        },
+                        leaf: {
+                            400: '#81C784',
+                            500: '#66BB6A',
+                            600: '#4CAF50',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <img src="img/logo GrowEducation.png" alt="Logo GrowEducation" class="logo-img">
+            <span class="logo-text">GROWEDUCATION</span>
+        </div>
+        
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profil">Profil</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#tim">Tim</a></li>
+            <li><a href="hubungi kami.html" class="btn-nav">Hubungi Kami</a></li>
+        </ul>
+    </nav>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="text-3xl font-bold text-brown-900">Membangun Masa Depan Melalui Pendidikan</h1>
+            <p>Platform edukasi yang membantu siswa belajar lebih mudah, efektif, dan menyenangkan.</p>
+            <div class="hero-btns">
+                <a href="#profil" class="btn-primary">Pelajari Lebih Lanjut</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="img/logo awal.png" alt="Ilustrasi Edukasi">
+        </div>
+    </header>
+
+    <section id="profil" class="about">
+    <h2 class="text-3xl font-bold text-brown-900">Tentang GrowEducation</h2>
+    <div class="about-container">
+        <div class="about-img">
+            <img src="https://z-cdn-media.chatglm.cn/files/006be402-9f5a-49d6-a10a-3e714226aaa6.png?auth_key=1874779785-41fbdbee82a04546b133ccf3aa237e6e-0-8b02babd030ba5a2091fa4782af20e7e" alt="Foto GrowEducation" class="rounded-lg shadow-md">
+        </div>
+        
+        <div class="about-text">
+            <p><strong>GrowEducation</strong> adalah perusahaan yang berfokus pada pengembangan media pembelajaran digital.</p>
+            <p><strong>Visi:</strong> Menjadi platform pendidikan digital yang inovatif.</p> <br>
+            <p><strong>Misi:</strong></p> 
+            <ul>
+                <li>Membantu siswa memahami materi dengan mudah</li>
+                <li>Pengembangan media belajar interaktif</li>
+                <li>Mendukung guru dalam pembelajaran digital</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+    <section id="layanan" class="services">
+        <h2 class="text-3xl font-bold text-brown-900">Layanan Kami</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-img-container">
+                    <img src="img/logo Media Pembelajaran Digital.png" alt="Media Pembelajaran Digital">
+                </div>
+                <h3 class="text-3xl font-bold text-brown-900">Media Pembelajaran Digital</h3>
+                <p>Menyediakan materi belajar digital yang mudah dipahami.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-img-container">
+                    <img src="img/logo Website Edukasi Interaktif.png" alt="Website Edukasi Interaktif">
+                </div>
+                <h3 class="text-3xl font-bold text-brown-900">Website Edukasi Interaktif</h3>
+                <p>Platform belajar online yang interaktif dan menarik.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-img-container">
+                    <img src="img/logo Konten Belajar Kreatif.png" alt="Konten Belajar Interaktif">
+                </div>
+                <h3 class="text-3xl font-bold text-brown-900">Konten Belajar Interaktif</h3>
+                <p>Menyajikan konten belajar yang kreatif dan inovatif.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Anggota -->
+    <section id="anggota" class="py-14 px-5">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-brown-900">Anggota Tim Kami</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Anggota 1 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="david.jpg" alt="Ahmad Fauzi" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Muhammad David Yusuf</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">CEO GrowEducation</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                        Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+                <!-- Anggota 2 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="yogi.jpg" alt="Siti Nurhaliza" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Yogi Ferdi Ansyah</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">Back-End Developer</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                        Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+                <!-- Anggota 3 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="aan.jpg" alt="Budi Santoso" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Muhammad Anshari Rahman</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">Konten Kreator</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                        Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+                <!-- Anggota 4 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="dina.jpg" alt="Dewi Rahmawati" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Dina</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">UI/UX, Front-End Dev</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                        Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+                <!-- Anggota 5 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="nayah.jpg" alt="Rizky Pratama" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Putri Nur Inayah</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">Front-End Developer, Copy Writer</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                       Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+                <!-- Anggota 6 -->
+                <div class="bg-white border border-brown-100 rounded-xl p-6 text-center hover:shadow-md transition-shadow">
+                    <img src="sara.jpg" alt="Anisa Putri" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover border-2 border-brown-200">
+                    <h3 class="font-bold text-brown-800 text-lg">Sara Nazilla</h3>
+                    <p class="text-leaf-600 text-sm font-medium mb-3">UI/UX, Front-end Dev</p>
+                    <p class="text-brown-500 text-sm leading-relaxed">
+                        Mmmmmmmmmmmmmmmmmm
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="py-14 px-5 bg-brown-800">
+        <div class="max-w-2xl mx-auto text-center">
+            <p class="text-brown-300 font-medium text-sm mb-2">Kontak</p>
+            <h2 class="text-3xl font-bold text-white mb-4">Ingin Bergabung atau Bertanya?</h2>
+            <p class="text-brown-200 text-sm leading-relaxed mb-8">
+                Jangan ragu untuk menghubungi kami melalui WhatsApp. Kami senang bisa berkenalan dengan Anda.
+            </p>
+            <a href="https://wa.me/6281234567890?text=Halo%20Grow%20Education%2C%20saya%20ingin%20bertanya." target="_blank" class="inline-flex items-center justify-center gap-3 bg-leaf-500 text-white font-bold text-lg px-8 py-4 rounded-xl hover:bg-leaf-600 transition-colors shadow-lg">
+                <span class="iconify" data-icon="ic:baseline-whatsapp" data-width="26"></span>
+                Chat via WhatsApp
+            </a>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-6 text-brown-200 text-sm">
+                <div class="flex items-center gap-2">
+                    <span class="iconify text-brown-400" data-icon="solar:phone-bold" data-width="18"></span>
+                    <span>0812-3456-7890</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="iconify text-brown-400" data-icon="solar:map-point-bold" data-width="18"></span>
+                    <span>Jl. Brigjend H. Hasan Basri No. 6</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-5 bg-brown-900 text-center">
+        <p class="text-brown-400 text-sm">&copy; 2025 Grow Education. Semua hak dilindungi.</p>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Grow%20Education%2C%20saya%20ingin%20bertanya." target="_blank" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-leaf-500 rounded-full flex items-center justify-center shadow-lg hover:bg-leaf-600 transition-transform hover:scale-110">
+        <span class="iconify text-white" data-icon="ic:baseline-whatsapp" data-width="30"></span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
